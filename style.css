@@ -1,0 +1,69 @@
+/* .card img{
+    align-items: center;
+    height: px;
+    position: relative;
+    border: 10px gray;
+
+}
+
+.card:hover img{
+    transition: 0.3s ;
+    background-image: url(img/svaf.jpg);
+} */
+
+main{
+    margin: 5px;
+}
+
+.image-container {
+    width: 500px;
+    height: 800px;
+    background-image: url('img/la.jpg');
+    background-size: cover;
+    transition: 0.3s ease;
+}
+
+.image-container:hover {
+    background-image: url('img/la1.jpg');
+    background-size: cover;
+}   
+
+.image-pao {
+    width: 500px;
+    height: 800px;
+    background-image: url('img/pao.jpg');
+    background-size: cover;
+    transition: 0.3s ease;
+}
+
+.image-pao:hover {
+    background-image: url('img/pao1.jpg');
+    background-size: cover;
+}   
+
+.image-heng {
+    width: 500px;
+    height: 800px;
+    background-image: url('img/heng.jpg');
+    background-size: cover;
+    transition: 0.3s ease;
+}
+
+.image-heng:hover {
+    background-image: url('img/heng1.jpg');
+    background-size: cover;
+    width: 800px;
+    height: 800px;
+}   
+
+.image-ly {
+    width: 800px;
+    height: 800px;
+    background-image: url('img/Screenshot\ 2026-08-21\ 115721.png');
+    background-size: cover;
+    transition: 0.3s ease;
+}
+
+.image-ly:hover {
+    background-image: url('img/ly.jpg');
+}   
